@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": null,
+  "updated_at": null,
+  "profile": {"language": "pt-BR", "subject": null, "goal": null, "exam": null, "board": null, "syllabus_source_id": null, "time_budget": null, "prior_knowledge": null, "preferences": {}, "anki_mode": "manual"},
+  "roadmap": {"status": "draft", "modules": [], "excluded_topics": [], "changes": []},
+  "sources": [],
+  "bibliographic_plan": [],
+  "chapters": [],
+  "units": [],
+  "competencies": [],
+  "evidence": [],
+  "misconceptions": [],
+  "anki_candidates": [],
+  "assessments": [],
+  "review_pending": [],
+  "session": {"id": null, "phase": "interview", "resume_phase": null, "module_id": null, "chapter_id": null, "unit_id": null, "current_item_id": null, "pending_action": "Identificar objetivo e disciplina", "pending_questions": [], "feedback_queue": [], "assessment_id": null, "last_checkpoint": null},
+  "history": []
+}

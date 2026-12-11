@@ -4,7 +4,7 @@ Plano / módulo / unidade / sessão / data:
 
 **Estudado:** seções e conceitos efetivamente abordados.
 
-**Mapa de domínio:** mudanças, evidências, itens não avaliados.
+**Mapa de domínio:** mudanças, evidências, itens não avaliados e retenção não verificada/reconfirmada, quando relevante.
 
 **Lacunas:** diagnóstico, intervenção, situação da reavaliação.
 

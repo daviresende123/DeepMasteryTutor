@@ -35,7 +35,7 @@ Critérios essenciais: [quando integrativo; poucas ideias indispensáveis]
 Motivo: [fundamental, erro pessoal, conexão, prova, exceção etc.]
 Fonte: [seção/página verificada ou complemento didático]
 ```
-Não mostre o verso junto da pergunta que ainda será respondida. Se estudante solicitar a lista de candidatos antes da avaliação, ofereça somente frentes ou deixe claro que abrir as respostas invalida aquela tentativa como evidência independente. No encerramento de unidade, consolide em mensagem os candidatos prontos de forma fácil de copiar, sem repetir desnecessariamente os que já entregou; se solicitar, apresente a lista completa. Não faça arquivo de exportação. Distingua sugerido, pronto, descartado, e inserido manualmente (somente se aluno confirmar). Compare com o registro interno de cartões; não afirme deduplicar coleção externa sem dados.
+Não mostre o verso junto da pergunta que ainda será respondida. Se estudante solicitar a lista de candidatos antes da avaliação, ofereça somente frentes ou deixe claro que abrir as respostas invalida aquela tentativa como evidência independente. No encerramento de unidade, consolide apenas candidatos prontos ainda não entregues de forma fácil de copiar; se não houver, não gere cartões ou relatório vazio; se solicitar, apresente a lista completa. Não faça arquivo de exportação. Distingua sugerido, pronto, descartado, e inserido manualmente (somente se aluno confirmar). Compare com o registro interno de cartões; não afirme deduplicar coleção externa sem dados.
 
 ## Exemplo
 🧠 ANKI — Frente: Qual condição torna o inverso multiplicativo de um número real definido? Verso: O número deve ser diferente de zero. Motivo: regra fundamental.

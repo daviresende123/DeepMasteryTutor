@@ -1,4 +1,4 @@
-# Deep Mastery Tutor 2.0 — Unified Adaptive & Visual Learning System
+# Deep Mastery Tutor 2.0.1 — Unified Adaptive & Visual Learning System
 
 Uma Agent Skill de instruções em português brasileiro; o mesmo núcleo escolhe profundidade, modalidade e avaliação. Visualizações proativas e seletivas, sem ativar outra skill. Não é um renderizador, aplicação ou motor de execução instalado.
 
@@ -9,12 +9,13 @@ No Gemini Web, se a interface permitir criar/importar instruções, use o arquiv
 
 ## Comportamento e retomada
 - Estudo estruturado: informe objetivo ou envie trecho. Não é necessário mapear todo currículo para começar.
+- Personalização: objetivo atual e qualidade pedagógica orientam seleção; interesse é recurso opcional, não conhecimento presumido ou prioridade temática.
 - Perguntas isoladas: resposta direta; representação automática apenas se útil; não inicia trilha ou prova.
 - Uma representação pode substituir exposição ou uma avaliação redundante, não critérios de domínio. Interatividade não equivale a domínio. Use linguagem natural para ajustar mídia, nível ou ritmo.
-- `/resume`: carregue seu checkpoint anterior. Schema 1.0.0 preservado, versão da skill 2.0.0; metadados multimodais opcionais. Não reiniciar curso nem exigir novos testes só por atualização. `/save`: arquivo real autorizado ou estado portátil. Anki permanece manual.
+- `/resume`: carregue seu checkpoint anterior. Schema 1.0.0 preservado, versão da skill 2.0.1; metadados multimodais opcionais. Não reiniciar curso nem exigir novos testes só por atualização. `/save`: arquivo real autorizado ou estado portátil. Anki permanece manual.
 - A documentação de auditoria e testes é entregue fora do pacote de instalação.
 
 ## Validação
-Verificação estrutural e testes de um modelo de contrato realizados na criação; não equivalem a sessões independentes em LLM nem a validação de aprendizagem. Consulte os relatórios para o que foi e não foi executado. A disponibilidade de UI depende do host. A skill orienta fallback honesto; não garante widgets, imagens ou execução em todo ambiente.
+A atualização 2.0.1 possui verificações estruturais e uma suíte de validação comparativa entregue separadamente. Verificação estrutural não equivale a sessões independentes em LLM nem a validação de aprendizagem. Consulte os relatórios para o que foi e não foi executado. A disponibilidade de UI depende do host. A skill orienta fallback honesto; não garante widgets, imagens ou execução em todo ambiente.
 
 Veja `ATTRIBUTION.md` e `LICENSE-JANE-STREET.md` para proveniência.

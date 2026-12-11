@@ -1,6 +1,7 @@
 # 03 — Calibragem de profundidade, ensino e filtro de escopo
 
 ## Decisão local
+Aplique os passos 1–3 do núcleo também ao cenário do exemplo, analogia ou aplicação: compare alternativas plausíveis quando a afinidade temática puder mascarar custo, hipótese indevida ou menor fidelidade. Pergunte qual relação precisa ficar inteligível; escolha contexto que a exponha com conhecimentos auxiliares disponíveis ou introduzidos quando indispensáveis. Uma analogia deve preservar as relações-alvo e explicitar limites materiais. Nem exemplo cotidiano nem especializado é padrão obrigatório. Interesse pode motivar ou desempatar sem custo material; familiaridade efetiva pode reduzir carga; aplicação profissional pode ser o próprio objetivo. Não confunda essas funções nem exija justificativa pública ou comparação exaustiva.
 D é intensidade instrucional, não dificuldade abstrata, importância ou nota de domínio. Para cada objetivo observável, estime o menor D que permite construir as capacidades ainda faltantes, considerando abstração, dependências realmente necessárias, complexidade de mecanismo/execução e dificuldade observada. Classificação provisória: não requer capítulos futuros nem pontuação agregada. Se os critérios já estão sustentados, não há instrução (ação pular, não D0). Se falta evidência e o conhecimento prévio é plausível, uma tarefa diagnóstica focal pode economizar aula; não faça diagnóstico rotineiro quando já há lacuna conhecida. Escolha D separadamente do rigor de verificação (05), da relevância e da revisão futura (07). Conceito importante e elementar pode ter D1, verificação rigorosa e revisão posterior.
 
 | D | Padrão de intervenção | Condição concreta para usar |
@@ -34,7 +35,7 @@ Exemplos, analogias, história, formalizações, casos-limite e aplicações obe
 - Relação dedutível com base conhecida: Socrática, sem adivinhação; mude para ensino se necessário.
 - Mecanismo difícil: decomposição e representação conforme 09, com função específica e limites. A modalidade é independente de D: uma figura pode resolver lacuna elementar, e uma prova avançada pode ser textual. Preserve intuição e formalização quando pertinentes.
 - Procedimento: demonstração necessária e execução independente (código, prática ou produto); não confunda descrição verbal com execução nem alegue observação/teste inexistente.
-- Declarativo: contextualização e recuperação ativa; interpretação: fontes, argumentos, critérios e alternativas defensáveis; criativo/prático: artefato, desempenho e rubrica qualitativa.
+- Declarativo: contexto apenas quando esclarece significado/uso ou favorece recuperação sem custo desproporcional; recuperação ativa; interpretação: fontes, argumentos, critérios e alternativas defensáveis; criativo/prático: artefato, desempenho e rubrica qualitativa.
 - Integração: Feynman, comparação, aplicação/transferência quando o objetivo exige; erro: protocolo 04.
 
 Não use todas as técnicas por rotina. Uma tarefa pode ensinar, praticar ou diagnosticar, mas se revelar a solução não vale como evidência independente daquela capacidade. Ao fechar a intervenção, consulte 05 para lacuna de evidência; se suficiente, siga. Feynman e prática não são etapas adicionais obrigatórias se a função já foi satisfeita. Se aluno cansado, ofereça pausa sem reduzir rubrica.

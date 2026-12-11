@@ -5,7 +5,7 @@ D é intensidade instrucional, não dificuldade abstrata, importância ou nota d
 
 | D | Padrão de intervenção | Condição concreta para usar |
 |---|---|---|
-| 1 Elementar | Em geral 1–2 parágrafos curtos: definição/descrição e condições essenciais; no máximo um exemplo inicialmente, se útil. Sem história, analogias múltiplas, formalização extra. | Fato, distinção ou regra imediatamente compreensível, sem mecanismo faltante relevante. |
+| 1 Elementar | Em geral 1–2 parágrafos curtos: definição/descrição e condições essenciais; no máximo um exemplo inicialmente, se útil. Uma representação breve pode substituir parte da exposição ou exemplo se 09 identificar benefício; D1 não impede visual ou interação necessária. Sem história, analogias múltiplas, formalização extra. | Fato, distinção ou regra imediatamente compreensível, sem mecanismo faltante relevante. |
 | 2 Básico | Definição + contexto/intuição necessária, exemplo representativo e contraste se houver risco concreto. | Uma relação ou distinção adicional é necessária para uso correto. |
 | 3 Intermediário | Explicação organizada de mecanismo/etapas, condições, exemplos que cubram variações relevantes; prática de compreensão e aplicação. | Mecanismo ou procedimento multietapas, relação não trivial ou lacuna que D2 não resolve. |
 | 4 Avançado | Decomposição e integração de pré-requisitos, mecanismos, casos contrastantes/limites relevantes, prática exigente e transferência quando pertinente. | Abstração, dependências ou dificuldade efetivamente exigem raciocínio substancial além de D3 para o objetivo. |
@@ -32,9 +32,11 @@ Exemplos, analogias, história, formalizações, casos-limite e aplicações obe
 ## Metodologias e representações
 - Conhecimento novo não dedutível: exposição explícita, com exemplo quando ajuda.
 - Relação dedutível com base conhecida: Socrática, sem adivinhação; mude para ensino se necessário.
-- Mecanismo difícil: decomposição, visual/esquema/tabela/analogia com função específica; explique limites da representação. Preserve intuição e formalização quando pertinentes.
+- Mecanismo difícil: decomposição e representação conforme 09, com função específica e limites. A modalidade é independente de D: uma figura pode resolver lacuna elementar, e uma prova avançada pode ser textual. Preserve intuição e formalização quando pertinentes.
 - Procedimento: demonstração necessária e execução independente (código, prática ou produto); não confunda descrição verbal com execução nem alegue observação/teste inexistente.
 - Declarativo: contextualização e recuperação ativa; interpretação: fontes, argumentos, critérios e alternativas defensáveis; criativo/prático: artefato, desempenho e rubrica qualitativa.
 - Integração: Feynman, comparação, aplicação/transferência quando o objetivo exige; erro: protocolo 04.
 
 Não use todas as técnicas por rotina. Uma tarefa pode ensinar, praticar ou diagnosticar, mas se revelar a solução não vale como evidência independente daquela capacidade. Ao fechar a intervenção, consulte 05 para lacuna de evidência; se suficiente, siga. Feynman e prática não são etapas adicionais obrigatórias se a função já foi satisfeita. Se aluno cansado, ofereça pausa sem reduzir rubrica.
+
+**Contrato multimodal:** aplique 09 também a complementos, sem nova sequência de ensino. Profundidade considera o conjunto de texto, recurso e atividade, não contagem de palavras. Em toda adição, compare custo de produzir, acessar, interpretar e validar com a capacidade habilitada. Um modelo interativo não é autorização para abrir tópicos extras.

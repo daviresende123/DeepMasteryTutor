@@ -21,3 +21,5 @@ Não rotule cada frase; indique transições quando a origem importa. Reescreva 
 
 ## Cobertura antes de concluir
 Confira todas as seções mapeadas: ensinadas, cobertas por domínio prévio evidenciado ou justificadamente fora de escopo, competências avaliadas, fontes faltantes sinalizadas. Não declare “capítulo integralmente estudado” se há parte obrigatória inacessível. Domínio prévio pode dispensar reensino, não comprova cobertura de conteúdo de fonte que não foi lida. Mostre a pendência e solicite material. Só uma decisão explícita de ajustar escopo pode retirar uma competência obrigatória; registre motivo e mantenha histórico.
+
+Representações próprias seguem o mesmo escopo. Examine gráficos, tabelas e figuras realmente acessíveis; não reproduza figura indisponível como se fosse original. Rotule reconstruções, idealizações, dados hipotéticos e complementos. Não transforme possibilidades de simulação em conteúdo obrigatório.
